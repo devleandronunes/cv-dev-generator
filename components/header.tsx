@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Globe, Share2, Check, MessageCircle, Linkedin, Facebook, Twitter, Instagram, Link } from "lucide-react"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { useState } from "react"
+import { ThemeToggle } from "@/components/theme-toggle"
 
 interface HeaderProps {
   language: "en" | "pt"
@@ -81,17 +82,19 @@ export function Header({ language, onLanguageChange }: HeaderProps) {
   }
 
   return (
-    <header className="bg-white shadow-sm border-b">
+    <header className="bg-white shadow-sm border-b dark:bg-card">
       <div className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-4">
-            <Image src="/logo.webp" alt="cv.dev" width={120} height={40} className="h-10 w-auto" />
+            <Image src="/logo.webp" alt="cv.dev" width={120} height={40} className="h-10 w-auto rounded-md" />
             <div className="hidden md:block">
-              <p className="text-sm text-gray-600">{t.title}</p>
+              <p className="text-sm text-gray-600 dark:text-muted-foreground">{t.title}</p>
             </div>
           </div>
 
           <div className="flex items-center space-x-2">
+            <ThemeToggle language={language} />
+
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button variant="outline" size="sm">
@@ -108,7 +111,7 @@ export function Header({ language, onLanguageChange }: HeaderProps) {
                     </>
                   ) : (
                     <>
-                      <Link className="h-4 w-4 mr-2 text-gray-600" />
+                      <Link className="h-4 w-4 mr-2 text-gray-600 dark:text-muted-foreground" />
                       {t.copyLink}
                     </>
                   )}

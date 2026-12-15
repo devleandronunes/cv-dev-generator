@@ -75,7 +75,7 @@ export function SkillsForm({ data, onChange, language }: SkillsFormProps) {
         {data.map((skill, index) => (
           <Badge key={index} variant="secondary" className="flex items-center gap-1">
             {skill}
-            <button onClick={() => removeSkill(skill)} className="ml-1 hover:bg-gray-300 rounded-full p-0.5">
+            <button onClick={() => removeSkill(skill)} className="ml-1 hover:bg-gray-300 dark:hover:bg-slate-600 rounded-full p-0.5">
               <X className="h-3 w-3" />
             </button>
           </Badge>

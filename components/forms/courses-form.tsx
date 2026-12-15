@@ -20,6 +20,7 @@ export function CoursesForm({ data, onChange, language }: CoursesFormProps) {
       institution: "Institution",
       date: "Date",
       courseTitle: "Course",
+      datePlaceholder: "MM/YYYY",
     },
     pt: {
       addCourse: "Adicionar Curso/Certificação",
@@ -27,6 +28,7 @@ export function CoursesForm({ data, onChange, language }: CoursesFormProps) {
       institution: "Instituição",
       date: "Data",
       courseTitle: "Curso",
+      datePlaceholder: "MM/AAAA",
     },
   }
 
@@ -84,7 +86,7 @@ export function CoursesForm({ data, onChange, language }: CoursesFormProps) {
                 <Input
                   value={course.date}
                   onChange={(e) => updateCourse(index, "date", e.target.value)}
-                  placeholder="MM/YYYY"
+                  placeholder={t.datePlaceholder}
                 />
               </div>
             </div>

@@ -1,4 +1,5 @@
 "use client"
+import { useEffect } from "react"
 import { Header } from "@/components/header"
 import { ResumeForm } from "@/components/resume-form"
 import { ResumePreview } from "@/components/resume-preview"
@@ -25,12 +26,22 @@ const initialData: ResumeData = {
   additionalInfo: "",
 }
 
+const documentTitles = {
+  en: "cv.dev - Developer Resume Generator",
+  pt: "cv.dev - Gerador de Currículo para Desenvolvedores",
+}
+
 export default function Home() {
   const [language, setLanguage] = useLocalStorage<"en" | "pt">("cv-dev-language", "en")
   const [resumeData, setResumeData] = useLocalStorage<ResumeData>("cv-dev-resume-data", initialData)
 
+  useEffect(() => {
+    document.documentElement.lang = language === "pt" ? "pt-BR" : "en-US"
+    document.title = documentTitles[language]
+  }, [language])
+
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-gray-50 dark:bg-slate-900">
       <Header language={language} onLanguageChange={setLanguage} />
       <main className="container mx-auto px-4 py-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
