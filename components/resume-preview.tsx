@@ -88,7 +88,7 @@ export function ResumePreview({ data, language }: ResumePreviewProps) {
       <CardContent className="p-0">
         <div
           id="resume-preview"
-          className="bg-white p-8 shadow-lg min-h-[800px] text-sm print:shadow-none print:p-6"
+          className="bg-white text-gray-900 p-8 shadow-lg min-h-[800px] text-sm print:shadow-none print:p-6"
           data-resume-data={JSON.stringify(data)}
         >
           <div className="mb-6">

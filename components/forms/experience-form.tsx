@@ -23,6 +23,7 @@ export function ExperienceForm({ data, onChange, language }: ExperienceFormProps
       endDate: "End Date (leave empty if current)",
       description: "Description",
       experienceTitle: "Experience",
+      datePlaceholder: "MM/YYYY",
     },
     pt: {
       addExperience: "Adicionar Experiência",
@@ -32,6 +33,7 @@ export function ExperienceForm({ data, onChange, language }: ExperienceFormProps
       endDate: "Data de Fim (deixe vazio se atual)",
       description: "Descrição",
       experienceTitle: "Experiência",
+      datePlaceholder: "MM/AAAA",
     },
   }
 
@@ -92,7 +94,7 @@ export function ExperienceForm({ data, onChange, language }: ExperienceFormProps
               <Input
                 value={experience.startDate}
                 onChange={(e) => updateExperience(index, "startDate", e.target.value)}
-                placeholder="MM/YYYY"
+                placeholder={t.datePlaceholder}
               />
             </div>
             <div>
@@ -100,7 +102,7 @@ export function ExperienceForm({ data, onChange, language }: ExperienceFormProps
               <Input
                 value={experience.endDate}
                 onChange={(e) => updateExperience(index, "endDate", e.target.value)}
-                placeholder="MM/YYYY"
+                placeholder={t.datePlaceholder}
               />
             </div>
           </div>

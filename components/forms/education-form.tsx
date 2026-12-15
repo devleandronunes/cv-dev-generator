@@ -21,6 +21,7 @@ export function EducationForm({ data, onChange, language }: EducationFormProps) 
       startDate: "Start Date",
       endDate: "End Date (leave empty if current)",
       educationTitle: "Education",
+      datePlaceholder: "MM/YYYY",
     },
     pt: {
       addEducation: "Adicionar Formação",
@@ -29,6 +30,7 @@ export function EducationForm({ data, onChange, language }: EducationFormProps) 
       startDate: "Data de Início",
       endDate: "Data de Fim (deixe vazio se atual)",
       educationTitle: "Formação",
+      datePlaceholder: "MM/AAAA",
     },
   }
 
@@ -88,7 +90,7 @@ export function EducationForm({ data, onChange, language }: EducationFormProps) 
               <Input
                 value={education.startDate}
                 onChange={(e) => updateEducation(index, "startDate", e.target.value)}
-                placeholder="MM/YYYY"
+                placeholder={t.datePlaceholder}
               />
             </div>
             <div>
@@ -96,7 +98,7 @@ export function EducationForm({ data, onChange, language }: EducationFormProps) 
               <Input
                 value={education.endDate}
                 onChange={(e) => updateEducation(index, "endDate", e.target.value)}
-                placeholder="MM/YYYY"
+                placeholder={t.datePlaceholder}
               />
             </div>
           </div>

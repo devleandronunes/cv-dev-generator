@@ -42,6 +42,8 @@ O projeto está atualmente desenvolvido
 -   📝 **Preenchimento via Formulário:** Interface para inserir dados pessoais, experiência profissional, educação e habilidades.
 -   👁️ **Visualização em Tempo Real:** Veja as alterações no seu currículo instantaneamente à medida que preenche os dados.
 -   📄 **Impressão/Exportação para PDF:** Funcionalidade para imprimir ou salvar o currículo gerado como um arquivo PDF.
+-   🌗 **Tema claro e escuro:** o escuro é o padrão; o botão no cabeçalho alterna e a escolha fica salva no navegador. O currículo (pré-visualização e PDF) continua em papel branco.
+-   🌐 **Idiomas EN e PT:** en-US é o padrão; o menu no cabeçalho alterna a interface e o PDF gerado, e a escolha fica salva no navegador.
 -   🎨 **Design Responsivo:** A interface se adapta a diferentes tamanhos de tela, funcionando bem em desktops e dispositivos móveis.
 
 ---

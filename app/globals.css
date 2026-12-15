@@ -61,38 +61,38 @@
 /* Enhanced input styling for better visibility */
 @layer components {
   .enhanced-input {
-    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200;
+    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200 dark:border-slate-700 dark:bg-slate-900;
   }
 
   .enhanced-input:focus {
-    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50;
+    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50 dark:ring-blue-900;
   }
 
   .enhanced-input:hover {
-    @apply border-gray-400;
+    @apply border-gray-400 dark:border-slate-600;
   }
 
   .enhanced-textarea {
-    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200 resize-none;
+    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200 resize-none dark:border-slate-700 dark:bg-slate-900;
   }
 
   .enhanced-textarea:focus {
-    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50;
+    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50 dark:ring-blue-900;
   }
 
   .enhanced-textarea:hover {
-    @apply border-gray-400;
+    @apply border-gray-400 dark:border-slate-600;
   }
 
   .enhanced-select {
-    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200;
+    @apply border-2 border-gray-300 bg-white shadow-sm transition-all duration-200 dark:border-slate-700 dark:bg-slate-900;
   }
 
   .enhanced-select:focus {
-    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50;
+    @apply border-blue-500 ring-2 ring-blue-200 ring-opacity-50 dark:ring-blue-900;
   }
 
   .enhanced-select:hover {
-    @apply border-gray-400;
+    @apply border-gray-400 dark:border-slate-600;
   }
 }
